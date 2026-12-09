@@ -43,11 +43,16 @@ const TIMELINE = [
 ];
 
 const CERTIFICATIONS = [
-  { name: 'Machine Learning con Python', issuer: 'University of Michigan · 2025' },
-  { name: 'SQL para Ciencia de Datos', issuer: 'IBM · 2025' },
-  { name: 'Visualización de Datos con Python', issuer: 'IBM · 2025' },
-  { name: 'Power BI', issuer: 'Santander · 2025' },
-  { name: 'Ciencia de Datos e Inteligencia Artificial', issuer: 'IBM · 2023' },
+  { name: 'Applied Machine Learning in Python', issuer: 'University of Michigan · Coursera · Feb. 2025' },
+  { name: 'Databases and SQL for Data Science with Python', issuer: 'IBM · Coursera · Feb. 2025' },
+  { name: 'Data Visualization with Python', issuer: 'IBM · Coursera · Feb. 2025' },
+  { name: 'IBM Artificial Intelligence Practitioner Certificate', issuer: 'IBM · Dic. 2023' },
+  { name: 'Enterprise Design Thinking — Team Essentials for AI', issuer: 'IBM · Nov. 2023' },
+  { name: 'Enterprise Design Thinking Practitioner', issuer: 'IBM · May. 2023' },
+  { name: 'Genius en Python', issuer: 'UNAB · Coursera · Feb. 2025' },
+  { name: 'Python', issuer: 'Santander Open Academy · Oct. 2024' },
+  { name: 'Power BI', issuer: 'Santander Open Academy · May. 2025' },
+  { name: 'Excel', issuer: 'Santander Open Academy · Mar. 2025' },
 ];
 
 export default function About() {
